@@ -3,12 +3,15 @@ url: https://yaoxiangli.github.io/ggpower/
 template:
   bootstrap: 5
   bootswatch: flatly
-  package: ggpower
 
 navbar:
   structure:
-    left: [intro, reference, articles, news]
+    left: [reference, articles, news, ecosystem]
     right: [search, github]
+  components:
+    ecosystem:
+      text: ggcraft family
+      href: https://yaoxiangli.github.io/ggcraft/
 
 reference:
   - title: Compute API
@@ -42,6 +45,7 @@ reference:
       - plot_power_curve
       - plot_distribution
       - save_power_plot
+      - save_distribution_plot
   - title: Calculator
     contents:
       - ggpower_calculator

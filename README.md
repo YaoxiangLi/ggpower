@@ -14,6 +14,21 @@ six modules:
 4. Calculate output parameters.
 5. Inspect distribution plots, X-Y power plots, and protocol history.
 
+## Installation
+
+Install the released version from CRAN.
+
+```r
+install.packages("ggpower")
+```
+
+To install the development version, use GitHub.
+
+```r
+# install.packages("pak")
+pak::pak("YaoxiangLi/ggpower")
+```
+
 ## Supported Analysis Modes
 
 - A priori: compute required sample size.
@@ -40,9 +55,11 @@ Some advanced procedures use documented approximations. The result object includ
 method notes so these cases are visible in the GUI and protocol. See the
 [approximation catalog](https://yaoxiangli.github.io/ggpower/articles/approximation-catalog.html).
 
-## Examples
+## Quick start
 
 ```r
+library(ggpower)
+
 power_compute(
   "t_one_sample",
   "a_priori",
